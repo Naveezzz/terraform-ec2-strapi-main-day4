@@ -263,4 +263,4 @@ Provision → Configure → Deploy → Access → Destroy
 
 It builds strong foundations in Terraform + AWS + Automation, preparing you for real cloud engineering tasks.
 
-Happy Learning & Deploying! 🚀
+Happy Learning & Deploying! 
